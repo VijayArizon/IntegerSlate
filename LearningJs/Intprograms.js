@@ -232,7 +232,6 @@ if(regeXPasword.test(wrd)){
 // print duplicates
 
 const abc ="testing@123";
-let dup={};
 
 const map= new Map();
 
@@ -247,12 +246,22 @@ map.set(abc[i],1);
 
 
 for(const [key, value] of map){
-    if(value>1){
+    if(value===1){
         console.log(key, value);
     }
 }
 
 
 const sums =(a,b)=>{
-   a+b;
+   return a+b;
 }
+
+ let word1 ="";
+const ac= "For interviews, don't just memorize the code. Be ready to explain what the outer loop represents, what the inner loop represents, and why the space/star formula is used.";
+const wd =ac.split(".");
+
+for(let i=0;i<wd.length;i++){
+    console.log(wd[i].trim());
+}
+
+console.log(sums(5,6) +" Sum of two numbers");
